@@ -1,0 +1,42 @@
+# Dot-source this file before running dbt:
+#   . .\set-env.ps1
+# or . ..\set-env.ps1 if you're running the script from airbnb/ folder
+# !! Do this every time you open a new PowerShell terminal, as env vars are not persisted !!
+# First-time only (one-shot per machine):
+#   Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+$env:SNOWFLAKE_ACCOUNT = "WADHCBU-MJ86072"
+$env:DBT_USER = "dbt"
+$env:PRIVATE_KEY_PASSPHRASE = "q"
+$env:PRIVATE_KEY = @"
+-----BEGIN ENCRYPTED PRIVATE KEY-----
+MIIFNTBfBgkqhkiG9w0BBQ0wUjAxBgkqhkiG9w0BBQwwJAQQPnRPmP3E77PZBQes
+GkfIcAICCAAwDAYIKoZIhvcNAgkFADAdBglghkgBZQMEASoEEI+ZYHU+L6RfXLpN
+AGXacT4EggTQWOigsqNsRKNI+/ha1kQ/8+Q0chSQ4T7ZvUrOPwTXh9tzn/uTw04e
+bzBsM8vWTfLouTXCsWC4Jbe8wmxKEszBvcX9i0S20mlUDvnrkBto1+amR6dOiV+Z
+8gqXk3GIvRv6kY0YhzarltsZzlFqJCJ02yHgdfug1qtIIOUqY0T/bnRHZUV+t8ly
+7RGb4fxuoR4byftiMvOn6DIWQhIGgPvArYuKvRhJ4ZhXClXRmrIste8PFFeVUK4j
+wyUZzNamh01gxGy1l/CWMBP87p/48lzQwvZtA7u2fkv9XJloazE9r3sKjWZ1ZGrv
+5f1rPBms4N7k4NmbyNQ/ba9U2deN/OJvFF0NkutAiF76iHBVLkmKbd9ig9V8diSY
+zZ2gciUUgI/wsrZN6A2fi5JrbUiy6g7BXndMpWvs97ugSKXrKDA484be0blwKoyD
+TS5Ee/rcF45L5k7MGwW4MV98EMJBEJ58YT0H9n3quX4nAlJUA7nV26iiCTYSxf66
+ohsCM/zcP0UhUhw+tQC5QtHzwNrG2B5Tdm8cGKMSZMwTeCIYV/XuiWD+XojWTrfr
+iQMIIKhJSfcg4MN9UuJELkrbfTfynA4j/2gJNmQPcd8GSPaQXFQJA42RhKvx6Mxa
+HQmt/Q//LfjToQiAUKrs+OarAja2swznZBXK3zzqoSIH4ohsraw7KnNRCr4tMaRv
+Hh3kB8+YbGoBPrnCvifFAh8YzOItkgILHD/BGww/YnjMUOzMqVhBvhPfCVzCuCyH
+ypOx5sbJ6WyzDcxHp363RVAWt5rgU3Z63UmjmLbJZ1UsKIDRgmzr1dWOXNfCg5pP
+OggnC2+NxBt/rcWdbdGxynFVD03yL5tdY2RzeR73cR+ZpVAO43oB3Ztee7eODOMR
+GfIN8uEDcO4pwtjJqvjGQxumX6uGnSrBkd9o7ug0xFgdm7THwInlyahUzn8Hvjz1
+s1VfitwA45BG3fd/rkCt0hhEv9mcuJaRhbeJVitDK4sv6ZUuRcRN4mtQYp9Ijtw3
+qFjL/Uq2ZbAKxOWDNoSUeMjh/7x4Smf4/73NyEtV65JohKzKkSEfLRv03f2yS1aI
+JPKwxcz8W82Lrs+Q+K8wWnbM5qcdS5hCiqRe6mQ98FMsHbYeRIC3ZmmXXmc7HZ2c
+zyOWeDtUXnAho21Ggkk2r5QqmLTpryUpCvL52JZqYfRl54u89LbpbHhEnEefUf8U
+WbwsCVqCMWhiyqyr1IYr2rJiTlBrAuaAkdwNW/IAm90AXtZuJSv0tSXe6ap4u+H7
+D2vXua88vny7tag0JV8eyIv9m0d34c4up0eYQ8Kyk0bBK5byZjEhiCCTgvlcbQ3P
+TmPsLdkjTNuRRXKrRz8h0FlQmCS9vpEbFYDNsiwMei3luB5ye04Zm+CrENb9HsjH
+LkCEjmbRNj0SrD5EwjjSvInay5okpE450iOSYWx6HIBJ/nWKxKIGNEZYF9hY+mgb
+OaPUR0Vjys8DckyyYNvJQ2+3Fl1Tana231SEDqaW1wGpvTB5ZXRnCe7jUUVAlUWl
+7Z2yVWR9bfztHFgrEjSl+eNUDh5uo6kmYBFNwk0ggQ2SOPI72DK5dkqACk6EaMSM
+JJCNrq+dJ4ahexFbbCBK4RT1ich7zDSlfnJFqqeIbFfwuTUCMsLhlA4=
+-----END ENCRYPTED PRIVATE KEY-----
+"@
